@@ -30,6 +30,7 @@
         <a href="#apps">Приложения</a>
         <a href="#community">Сообщество</a>
         <a class="nav-premium" href="#premium"><span></span> Premium</a>
+        <button class="nav-auth" id="authButton" type="button" data-auth-open>Войти</button>
       </nav>
 
       <button class="menu-button" id="menuButton" type="button" aria-label="Открыть меню" aria-expanded="false">
@@ -287,6 +288,28 @@
     <div><b id="toastTitle">NEURA AI</b><p id="toastText"></p></div>
   </div>
 
+  <div class="auth-overlay" id="authOverlay" hidden>
+    <section class="auth-dialog" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+      <button class="auth-close" id="authClose" type="button" aria-label="Закрыть">×</button>
+      <div class="eyebrow">Аккаунт NEURA AI</div>
+      <h2 id="authTitle">Войти в аккаунт</h2>
+      <p class="auth-description">Вход и регистрация защищены Supabase Auth.</p>
+      <div class="auth-tabs" role="tablist" aria-label="Вход или регистрация">
+        <button type="button" class="active" data-auth-mode="login" role="tab" aria-selected="true">Вход</button>
+        <button type="button" data-auth-mode="signup" role="tab" aria-selected="false">Регистрация</button>
+      </div>
+      <form id="authForm">
+        <label for="authEmail">Электронная почта</label>
+        <input id="authEmail" name="email" type="email" autocomplete="email" required maxlength="254">
+        <label for="authPassword">Пароль</label>
+        <input id="authPassword" name="password" type="password" autocomplete="current-password" required minlength="8" maxlength="128">
+        <p class="auth-message" id="authMessage" role="status" aria-live="polite"></p>
+        <button class="button button-primary auth-submit" id="authSubmit" type="submit">Войти</button>
+      </form>
+    </section>
+  </div>
+
+  <script type="module" src="frontend/auth.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
