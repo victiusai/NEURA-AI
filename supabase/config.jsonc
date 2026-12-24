@@ -1,0 +1,37 @@
+{
+  "$schema": "https://supabase.com/schemas/config/v1.json",
+  "project_id": "neura-ai",
+  "api": {
+    "enabled": true,
+    "schemas": ["public", "graphql_public"],
+    "extra_search_path": ["public", "extensions"],
+    "max_rows": 1000
+  },
+  "db": {
+    "migrations": {
+      "enabled": true,
+      "schema_paths": []
+    },
+    "seed": {
+      "enabled": false,
+      "sql_paths": []
+    }
+  },
+  "storage": {
+    "enabled": true,
+    "file_size_limit": "50MiB"
+  },
+  "auth": {
+    "enabled": true,
+    "site_url": "http://localhost:8080",
+    "additional_redirect_urls": [
+      "http://localhost:8080",
+      "http://127.0.0.1:8080"
+    ],
+    "enable_signup": true,
+    "email": {
+      "enabled": true,
+      "enable_confirmations": true
+    }
+  }
+}

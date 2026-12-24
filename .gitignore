@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Build output
+dist/
+build/
+.next/
+coverage/
+
+# Local data and private files
+uploads/
+tmp/
+storage/
+*.sqlite
+*.sqlite3
+*.db
+*.pem
+*.key
+
+# Logs and caches
+*.log
+npm-debug.log*
+.eslintcache
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+supabase/.temp/
+supabase/.branches/

@@ -1,0 +1,21 @@
+{
+  "name": "neura-ai",
+  "private": true,
+  "workspaces": [
+    "backend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace backend",
+    "build": "npm run build --workspace backend",
+    "start": "npm run start --workspace backend",
+    "test": "npm run test --workspace backend",
+    "supabase:setup": "npm run supabase:plan",
+    "supabase:sync-migrations": "node scripts/sync-supabase-migrations.mjs",
+    "supabase:plan": "node scripts/setup-supabase.mjs plan",
+    "supabase:apply": "node scripts/setup-supabase.mjs apply",
+    "check": "npm run build --workspace backend && npm run test --workspace backend"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
